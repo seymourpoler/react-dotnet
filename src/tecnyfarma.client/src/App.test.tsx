@@ -6,7 +6,6 @@ describe('App', () => {
   it('renders navigation links', () => {
     render(<App />);
     expect(screen.getByRole('link', { name: /Home/i })).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /About/i })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /Contact/i })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /Products/i })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /Register/i })).toBeInTheDocument();

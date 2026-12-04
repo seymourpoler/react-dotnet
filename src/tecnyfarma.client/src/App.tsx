@@ -1,6 +1,5 @@
 import './App.css';
 import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
-import { About } from './components/About';
 import { Home } from './components/Home';
 import { ContactUs } from './components/ContactUs';
 import { Product } from './components/product/Product.tsx';;
@@ -15,7 +14,6 @@ export function App() {
         <BrowserRouter>
             <nav style={{ marginBottom: 24 }}>
                 <Link to="/">Home</Link> |{' '}
-                <Link to="/about">About</Link> |{' '}
                 <Link to="/contact">Contact</Link> |{' '}
                 <Link to="/products">Products</Link> |{' '}
                 <Link to="/register">Register</Link> |{' '}
@@ -26,7 +24,6 @@ export function App() {
 
             <Routes>
                 <Route path="/" element={<Home />} />
-                <Route path="/about" element={<About />} />
                 <Route path="/contact" element={<ContactUs />} />
                 <Route path="/products" element={<Product />} />
                 <Route path="/purchase/:productId" element={<Purchase />} />
